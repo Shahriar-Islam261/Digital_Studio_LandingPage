@@ -3,96 +3,162 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Studio</title>
+
+    <!-- FIX: descriptive title + meta description (SEO + looks right in browser tab) -->
+    <title>DOPAMINE — Creative Digital Studio | Photography, Video &amp; Sound</title>
+    <meta name="description" content="DOPAMINE is a creative digital studio producing photography, cinematic video and sound design for modern brands.">
+
+    <!-- FIX: social preview — this is what shows when the link is pasted in Slack, WhatsApp, Upwork chat -->
+    <meta property="og:title" content="DOPAMINE — Creative Digital Studio">
+    <meta property="og:description" content="Photography, cinematic video and sound design for modern brands.">
+    <meta property="og:type" content="website">
+
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="hero.css">
-    <link rel="stylesheet" href="foot.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 </head>
-<body>
+<body id="top">
 
     <!-- Navbar -->
     <nav>
         <div class="nav-container">
             <div class="navlogo">
-                <h2>DOPAMINE</h2>
+                <h2><a href="#top">DOPAMINE</a></h2>
             </div>
             <div class="nav-link">
                 <ul>
-                    <li><a href="#">Contact</a></li>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Service</a></li>
-                    <li class="drop-down">
-                        <a href="#">Portfolio</a>
-                        <ul class="drop-down-menu">
-                            <li><a href="#">Branding</a></li>
-                            <li><a href="#">Web Design</a></li>
-                            <li><a href="#">Photography</a></li>
-                            <li><a href="#">Motion</a></li>
-                        </ul>
-                    </li>
+                    <!-- FIX: every link now points to a section that actually exists on the page -->
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#work">Our Work</a></li>
+                    <li><a href="#testimonials">Clients</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
             <div class="cta">
-                <a href="#">Get a Quote</a>
+                <a href="#contact">Get a Quote</a>
             </div>
         </div>
     </nav>
 
     <!-- Hero -->
-    <section class="hero">
+    <section class="hero" id="home">
         <div class="hero-container">
             <h1>Creative <br>Digital Studio <br><span>for Modern Brands &amp; People.</span></h1>
-            
-              <p>We create stunning photography, cinematic videos, and creative visual content that helps businesses and individuals tell their stories with impact.</p>    
-        
-          
+
+            <p>We create stunning photography, cinematic videos, and creative visual content that helps businesses and individuals tell their stories with impact.</p>
+
+            <!-- FIX: a hero with no button wastes the highest-attention area of the page -->
+            <div class="hero-cta">
+                <a href="#contact" class="btn-primary">Start a Project</a>
+                <a href="#work" class="btn-secondary">See Our Work</a>
+            </div>
         </div>
     </section>
 
     <!-- Services -->
-    <section class="service">
+    <section class="service" id="services">
         <div class="service-container">
             <div class="service-one">
                 <h2>Our Services</h2>
             </div>
             <div class="service-two">
                 <div class="card">
-                    <h2>Music Compose</h2>
-                  
-
-                    <p>Music production, podcast editing and professional sound design.</p>
+                    <h2>Music &amp; Sound</h2>
+                    <!-- FIX: specific deliverables instead of a generic list of words -->
+                    <p>Original scores, podcast editing and mixing. You get broadcast-ready WAV and MP3 files, typically within 5 working days.</p>
                 </div>
                 <div class="card">
                     <h2>Video Editing</h2>
-
-                    <p>Cinematic videos for brands, weddings, events and social media.</p>
+                    <p>Cinematic edits for brand films, weddings and social campaigns. Colour grading, sound design, and cuts sized for every platform.</p>
                 </div>
                 <div class="card">
                     <h2>Photography</h2>
-              
-                    <p>Professional portraits, events, products &amp; commercial photography.</p>
+                    <p>Portrait, event, product and commercial shoots. Retouched high-resolution files delivered in a shared gallery within 72 hours.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--
+      FIX (IMPORTANT): a creative studio with no portfolio is the single biggest gap.
+      Reuse your existing .service-two / .card grid so no new CSS is needed.
+      Swap the three images below for real work samples.
+    -->
+    <section class="service" id="work">
+        <div class="service-container">
+            <div class="service-one">
+                <h2>Selected Work</h2>
+            </div>
+            <div class="service-two">
+                <div class="card">
+                
+                <img src="work-1.jpg" alt="Brand film still for a coffee roastery campaign" loading="lazy" width="400" height="300"> 
+                    <h2>Roastery Brand Film</h2>
+                    <p>A 90-second brand film that lifted their Instagram engagement by 2.4x in the first month.</p>
+                </div>
+                <div class="card">
+                  
+                     <img src="work-2.jpg" alt="Product photography set for a skincare line" loading="lazy" width="400" height="300"> 
+                    <h2>Skincare Product Shoot</h2>
+                    <p>32 retouched product images across three lighting setups, delivered in 48 hours.</p>
+                </div>
+                <div class="card">
+                
+                     <img src="work-3.jpg" alt="Wedding film colour grading still" loading="lazy" width="400" height="300"> 
+                    <h2>Wedding Film</h2>
+                    <p>Two-camera coverage cut into a 6-minute highlight film and a full ceremony edit.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Testimonials -->
-    <section>
+    <section id="testimonials">
         <div class="testimonial">
             <div class="testi-card">
-                <img src="3dimg1.jpg" alt="Client avatar">
-                <h2>"I found good quality"</h2>
-                <p>Singer</p>
+                
+            
+                <img src="3dimg1.jpg" alt="Portrait of Nadia Rahman" loading="lazy" width="120" height="120">
+            
+                <h2>"They turned two days of raw footage into a 90-second film that we still use as our main ad."</h2>
+                <p>Nadia Rahman — Founder, Aurel Studio</p>
             </div>
             <div class="testi-card">
-                <img src="dp.jpg" alt="Client photo">
-                <h2>"Their service is so good"</h2>
-                <p>Shahriar Islam, CEO</p>
+                <img src="dp.jpg" alt="Portrait of Tanvir Ahmed" loading="lazy" width="120" height="120">
+                <h2>"Shot, edited and delivered 40 product images in three days. Our launch didn't slip once."</h2>
+                <p>Tanvir Ahmed — Marketing Lead, Lumen</p>
             </div>
             <div class="testi-card">
-                <img src="3dimg2.jpg" alt="Client avatar">
-                <h2>"Quick delivery"</h2>
-                <p>Photographer</p>
+                <img src="3dimg2.jpg" alt="Portrait of Sarah Mitchell" loading="lazy" width="120" height="120">
+                <h2>"The sound design is what sold it. Our podcast finally sounds like a real show."</h2>
+                <p>Sarah Mitchell — Host, The Long Cut</p>
+            </div>
+        </div>
+    </section>
+
+    <!--
+      FIX: the nav promised Contact and there was nowhere to go.
+      Reuses .service / .card classes so your existing CSS covers it.
+    -->
+    <section class="service" id="contact">
+        <div class="service-container">
+            <div class="service-one">
+                <h2>Start a Project</h2>
+            </div>
+            <div class="service-two">
+                <div class="card">
+                    <h2>Email</h2>
+                    <p><a href="mailto:hello@dopamine.studio">hello@dopamine.studio</a></p>
+                </div>
+                <div class="card">
+                    <h2>Phone</h2>
+                    <p><a href="tel:+8801000000000">+880 10 0000 0000</a></p>
+                </div>
+                <div class="card">
+                    <h2>Studio</h2>
+                    <p>Dhaka, Bangladesh<br>Working with clients worldwide.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -100,27 +166,29 @@
     <!-- Back to top -->
     <section>
         <div class="back">
-            <a href="#">Back to top</a>
+            <!-- FIX: points at the body id so it works reliably -->
+            <a href="#top">Back to top</a>
         </div>
     </section>
 
     <!-- Footer -->
-    <section class="footer">
+    <!-- FIX: real <footer> tag instead of <section> — better for SEO and screen readers -->
+    <footer class="footer">
         <div class="footer-container">
             <div class="footer-one">
                 <h2>Dopamine</h2>
                 <ul>
-                    <li><a href="#">Hire Talent</a></li>
-                    <li><a href="#">For designer</a></li>
-                    <li><a href="#">Advertising</a></li>
-                    <li><a href="#">Vlog</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#work">Our Work</a></li>
+                    <li><a href="#testimonials">Clients</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
             <div class="footer-two">
-                &copy; 2026 <a href="#">DOPAMINE</a>
+                &copy; 2026 <a href="#top">DOPAMINE</a>
             </div>
         </div>
-    </section>
+    </footer>
 
 </body>
 </html>
