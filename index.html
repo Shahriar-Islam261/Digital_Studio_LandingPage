@@ -4,17 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- FIX: descriptive title + meta description (SEO + looks right in browser tab) -->
     <title>DOPAMINE — Creative Digital Studio | Photography, Video &amp; Sound</title>
     <meta name="description" content="DOPAMINE is a creative digital studio producing photography, cinematic video and sound design for modern brands.">
 
-    <!-- FIX: social preview — this is what shows when the link is pasted in Slack, WhatsApp, Upwork chat -->
+    <!-- NEW: favicon as an inline SVG — no extra file to upload, works everywhere -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230a0a0d'/><text x='50' y='72' font-size='64' font-family='Georgia,serif' font-weight='700' fill='%23ff2e88' text-anchor='middle'>D</text></svg>">
+
+    <!-- Social preview — this is what shows when the link is pasted in Slack, WhatsApp, Upwork chat -->
     <meta property="og:title" content="DOPAMINE — Creative Digital Studio">
     <meta property="og:description" content="Photography, cinematic video and sound design for modern brands.">
     <meta property="og:type" content="website">
+    <!-- NEW: og:url and og:image. The image MUST be an absolute URL — relative paths are ignored. -->
+    <meta property="og:url" content="https://shahriar-islam261.github.io/Digital_Studio_LandingPage/">
+    <meta property="og:image" content="https://shahriar-islam261.github.io/Digital_Studio_LandingPage/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0a0a0d">
 
     <link rel="stylesheet" href="style.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 </head>
@@ -28,7 +37,6 @@
             </div>
             <div class="nav-link">
                 <ul>
-                    <!-- FIX: every link now points to a section that actually exists on the page -->
                     <li><a href="#services">Services</a></li>
                     <li><a href="#work">Our Work</a></li>
                     <li><a href="#testimonials">Clients</a></li>
@@ -48,7 +56,6 @@
 
             <p>We create stunning photography, cinematic videos, and creative visual content that helps businesses and individuals tell their stories with impact.</p>
 
-            <!-- FIX: a hero with no button wastes the highest-attention area of the page -->
             <div class="hero-cta">
                 <a href="#contact" class="btn-primary">Start a Project</a>
                 <a href="#work" class="btn-secondary">See Our Work</a>
@@ -65,7 +72,6 @@
             <div class="service-two">
                 <div class="card">
                     <h2>Music &amp; Sound</h2>
-                    <!-- FIX: specific deliverables instead of a generic list of words -->
                     <p>Original scores, podcast editing and mixing. You get broadcast-ready WAV and MP3 files, typically within 5 working days.</p>
                 </div>
                 <div class="card">
@@ -80,11 +86,7 @@
         </div>
     </section>
 
-    <!--
-      FIX (IMPORTANT): a creative studio with no portfolio is the single biggest gap.
-      Reuse your existing .service-two / .card grid so no new CSS is needed.
-      Swap the three images below for real work samples.
-    -->
+    <!-- Selected Work -->
     <section class="service" id="work">
         <div class="service-container">
             <div class="service-one">
@@ -92,20 +94,17 @@
             </div>
             <div class="service-two">
                 <div class="card">
-                
-                <img src="work-1.jpg" alt="Brand film still for a coffee roastery campaign" loading="lazy" width="400" height="300"> 
+                    <img src="work-1.jpg" alt="Brand film still for a coffee roastery campaign" loading="lazy" width="400" height="300">
                     <h2>Roastery Brand Film</h2>
                     <p>A 90-second brand film that lifted their Instagram engagement by 2.4x in the first month.</p>
                 </div>
                 <div class="card">
-                  
-                     <img src="work-2.jpg" alt="Product photography set for a skincare line" loading="lazy" width="400" height="300"> 
+                    <img src="work-2.jpg" alt="Product photography set for a skincare line" loading="lazy" width="400" height="300">
                     <h2>Skincare Product Shoot</h2>
                     <p>32 retouched product images across three lighting setups, delivered in 48 hours.</p>
                 </div>
                 <div class="card">
-                
-                     <img src="work-3.jpg" alt="Wedding film colour grading still" loading="lazy" width="400" height="300"> 
+                    <img src="work-3.jpg" alt="Wedding film colour grading still" loading="lazy" width="400" height="300">
                     <h2>Wedding Film</h2>
                     <p>Two-camera coverage cut into a 6-minute highlight film and a full ceremony edit.</p>
                 </div>
@@ -117,10 +116,7 @@
     <section id="testimonials">
         <div class="testimonial">
             <div class="testi-card">
-                
-            
                 <img src="3dimg1.jpg" alt="Portrait of Nadia Rahman" loading="lazy" width="120" height="120">
-            
                 <h2>"They turned two days of raw footage into a 90-second film that we still use as our main ad."</h2>
                 <p>Nadia Rahman — Founder, Aurel Studio</p>
             </div>
@@ -137,15 +133,13 @@
         </div>
     </section>
 
-    <!--
-      FIX: the nav promised Contact and there was nowhere to go.
-      Reuses .service / .card classes so your existing CSS covers it.
-    -->
+    <!-- Contact -->
     <section class="service" id="contact">
         <div class="service-container">
             <div class="service-one">
                 <h2>Start a Project</h2>
             </div>
+
             <div class="service-two">
                 <div class="card">
                     <h2>Email</h2>
@@ -160,19 +154,97 @@
                     <p>Dhaka, Bangladesh<br>Working with clients worldwide.</p>
                 </div>
             </div>
+
+            <!--
+              NEW: a real enquiry form.
+
+              STEP 1 — go to formspree.io, make a free account, create a form.
+              STEP 2 — replace YOUR_FORM_ID below with the ID it gives you.
+              STEP 3 — submit the form once yourself and click the confirmation
+                       email Formspree sends. Until you do, submissions won't arrive.
+
+              No JavaScript here on purpose. The `required` attribute does the
+              validation, and the browser does it natively.
+            -->
+            <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+                <!-- what the email subject line will say -->
+                <input type="hidden" name="_subject" value="New project enquiry — DOPAMINE">
+
+                <!-- honeypot: bots fill this, humans never see it. Formspree drops those. -->
+                <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                <div class="field">
+                    <label for="cf-name">Name</label>
+                    <input id="cf-name" type="text" name="name" placeholder="Your name" required>
+                </div>
+
+                <div class="field">
+                    <label for="cf-email">Email</label>
+                    <input id="cf-email" type="email" name="email" placeholder="you@company.com" required>
+                </div>
+
+                <!--
+                  Custom dropdown. A native <select> popup is drawn by the
+                  operating system, so CSS can't style it. This is built from
+                  real elements, with the WAI-ARIA combobox pattern so keyboard
+                  and screen-reader users get the same behaviour.
+                  The value is submitted through the hidden input at the bottom.
+                -->
+                <div class="field field-full">
+                    <span class="select-label" id="cf-service-label">What do you need?</span>
+
+                    <div class="select" data-select>
+                        <button type="button" class="select-btn" id="cf-service-btn"
+                                role="combobox"
+                                aria-haspopup="listbox"
+                                aria-expanded="false"
+                                aria-controls="cf-service-list"
+                                aria-labelledby="cf-service-label cf-service-btn">
+                            <span class="select-value" data-placeholder>Choose a service</span>
+                            <svg class="select-arrow" width="14" height="9" viewBox="0 0 14 9" aria-hidden="true">
+                                <path d="M1 1l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+
+                        <!-- only visible on phones, dims the page behind the sheet -->
+                        <div class="select-backdrop" hidden></div>
+
+                        <ul class="select-list" id="cf-service-list" role="listbox"
+                            aria-labelledby="cf-service-label" hidden>
+                            <li class="select-option" role="option" id="cf-service-o1" aria-selected="false" data-value="Photography">Photography</li>
+                            <li class="select-option" role="option" id="cf-service-o2" aria-selected="false" data-value="Video editing">Video editing</li>
+                            <li class="select-option" role="option" id="cf-service-o3" aria-selected="false" data-value="Music &amp; sound design">Music &amp; sound design</li>
+                            <li class="select-option" role="option" id="cf-service-o4" aria-selected="false" data-value="A mix of these">A mix of these</li>
+                            <li class="select-option" role="option" id="cf-service-o5" aria-selected="false" data-value="Not sure yet">Not sure yet</li>
+                        </ul>
+
+                        <input type="hidden" name="service" value="" data-select-input data-required>
+                    </div>
+                </div>
+
+                <div class="field field-full">
+                    <label for="cf-message">About the project</label>
+                    <textarea id="cf-message" name="message" rows="5"
+                              placeholder="Tell me what you're making, when you need it, and a rough budget range." required></textarea>
+                </div>
+
+                <div class="field-full form-actions">
+                    <button type="submit">Send enquiry</button>
+                    <span class="form-note">I reply within a few hours.</span>
+                </div>
+            </form>
         </div>
     </section>
 
     <!-- Back to top -->
     <section>
         <div class="back">
-            <!-- FIX: points at the body id so it works reliably -->
             <a href="#top">Back to top</a>
         </div>
     </section>
 
     <!-- Footer -->
-    <!-- FIX: real <footer> tag instead of <section> — better for SEO and screen readers -->
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-one">
@@ -190,5 +262,6 @@
         </div>
     </footer>
 
+<script src="select.js"></script>
 </body>
 </html>
